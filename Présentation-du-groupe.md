@@ -3,7 +3,7 @@
 
 ### FARMING PROJECT
 
-Nous sommes  une équipe de **mappeurs**, ** moddeurs**, **scripteurs**, **testeurs**  internationaux  de différentes nationalités et  différents continents.
+Nous sommes  une équipe de **mappeurs, moddeurs, scripteurs, testeurs**  internationaux  de différentes nationalités et  différents continents.
 
 Notre premier projet est la réalisation d’une map de jeux farming simulator opus 22. 
 
